@@ -9,7 +9,7 @@ dependencies:
   jest: 26.4.2
   just-try: 2.1.0
   parse-dependency-range: 0.0.4
-  semver: 7.3.2
+  semver: 7.8.6
   ts-jest: 26.2.0_jest@26.4.2+typescript@4.0.2
   tslib: 2.0.1
   typescript: 4.0.2
@@ -3276,6 +3276,13 @@ packages:
     hasBin: true
     resolution:
       integrity: sha512-OrOb32TeeambH6UrhtShmF7CRDqhL6/5XpPNp2DuRH6+9QLw/orhp72j87v8Qa1ScDkvrrBNpZcDejAirJmfXQ==
+  /semver/7.8.6:
+    dev: false
+    engines:
+      node: '>=10'
+    hasBin: true
+    resolution:
+      integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
   /set-blocking/2.0.0:
     dev: false
     resolution:
